@@ -1,0 +1,5 @@
+/* Fix for Verified Badge Color - Override */
+.status-badge.verified {
+    background: rgba(34, 197, 94, 0.2) !important;
+    color: #22c55e !important;
+}
